@@ -1,0 +1,7 @@
+ollama
+SpeechRecognition
+pyaudio
+pyttsx3
+pyautogui
+psutil
+python-dotenv
